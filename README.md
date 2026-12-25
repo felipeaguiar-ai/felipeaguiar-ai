@@ -59,21 +59,7 @@
 
 | Project | Description | Status |
 |---|---|---|
-| [project-name](https://github.com/felipeaguiar-ai/project-name) | Short description of what it does | 🚧 In progress |
-| Coming soon | Next AI project | 💡 Idea |
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=felipeaguiar-ai&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=felipeaguiar-ai&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=felipeaguiar-ai&theme=tokyonight&hide_border=true" />
-</p>
+| [AI Trends Radar](https://github.com/felipeaguiar-ai/ai-trends-radar) | AI news, tools and models from China and around the world, in Portuguese. The model list updates weekly with GitHub Actions | 🟢 Live |
 
 ---
 
