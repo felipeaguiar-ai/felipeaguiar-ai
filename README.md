@@ -7,6 +7,8 @@ Passei anos vendo o mesmo problema: o anúncio traz conversa, e a venda se perde
 
 **Já funciona e está sendo testado em trabalhos reais.** Lê os dados de uma campanha, mostra onde olhar quando o resultado piora, propõe o que fazer e **só aprova com um "sim" humano**; as recusas também ficam anotadas. Ele não altera a conta de anúncios.
 
+👉 **[Conheça a história do agente](https://github.com/felipeaguiar-ai/agente-de-anuncios-vitrine)**
+
 ### Outro projeto público
 
 [AI Trends Radar](https://github.com/felipeaguiar-ai/ai-trends-radar): novidades de IA da China e do mundo, em português. A lista de modelos se atualiza toda semana.
